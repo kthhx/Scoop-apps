@@ -1,17 +1,17 @@
 {
-    "version": "1.31.0",
+    "version": "1.32.0",
     "description": "Zed-i18n is a tool that extracts UI strings from release versions of the Zed editor and applies translations to create multilingual builds.",
     "homepage": "https://zed.dev/",
     "license": "AGPL-3.0, Apache-2.0, GPL-3.0",
     "notes": "Please manually disable Zed's auto-update feature in the settings to prevent the updater from installing the program in unintended locations.",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/LI-NA/zed-i18n/releases/download/v1.31.0-i18n.1/Zed-i18n-windows-x86_64.exe",
-            "hash": "5bb888e8f27905ca27ba89f1c2734dd54cc5f5fb7edab1dc3448525dc66e7d93"
+            "url": "https://github.com/LI-NA/zed-i18n/releases/download/v1.32.0-i18n.1/Zed-i18n-windows-x86_64.exe",
+            "hash": "829776a69b2596bf70e60b729287851249f61ca9b52077c60f782ff1eff3e375"
         },
         "arm64": {
-            "url": "https://github.com/LI-NA/zed-i18n/releases/download/v1.31.0-i18n.1/Zed-i18n-windows-aarch64.exe",
-            "hash": "1bf0e9fb48eecfb61516d87cfd0f9ee6f407c04944bc5a8257bdfaabe176742c"
+            "url": "https://github.com/LI-NA/zed-i18n/releases/download/v1.32.0-i18n.1/Zed-i18n-windows-aarch64.exe",
+            "hash": "d9e7e1ec09c3c09838758023434a0e837ffeeef3d107eb4513e8c7edb226c9e4"
         }
     },
     "installer": {
