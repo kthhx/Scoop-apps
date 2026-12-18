@@ -1,12 +1,12 @@
 {
-    "version": "1.4.5",
+    "version": "1.4.6",
     "description": "起点阅读自动化任务",
     "homepage": "https://github.com/qdjob/QDjob",
     "license": "GPL-3.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/qdjob/QDjob/releases/download/QDjob_v1.4.5/QDjob_windows.zip",
-            "hash": "10c5f199b5e037b922f670eaa3a372a18d4169cdf0201b55a830f103bc55c272"
+            "url": "https://github.com/qdjob/QDjob/releases/download/QDjob_v1.4.6/QDjob_windows.zip",
+            "hash": "26ca55aae919ff694d9928647a11d4af7fa88e57ad0f7a94287ed2a4172ba537"
         }
     },
     "persist": [
