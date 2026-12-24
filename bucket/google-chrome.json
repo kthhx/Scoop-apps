@@ -1,12 +1,12 @@
 {
-    "version": "159.0.8154.108",
+    "version": "159.0.8154.113",
     "description": "Google Chrome Portable",
     "homepage": "https://www.google.com/chrome/",
     "license": "Freeware",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/chuan0712/Google-Chrome-Portable/releases/download/v159.0.8154.108/chrome-windows-amd64.7z",
-            "hash": "99acbbb90cb7aa0ff40016338f8076e0cf8eee1c861207f6aa898b32a8bc6a86",
+            "url": "https://github.com/chuan0712/Google-Chrome-Portable/releases/download/v159.0.8154.113/chrome-windows-amd64.7z",
+            "hash": "3c5fb871549108d9cfcaf60cc02c811debdbdd031244cdd7b02b0b09a4acdb72",
             "extract_dir": "Chrome"
         }
     },
